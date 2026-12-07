@@ -529,6 +529,10 @@ img {
   color: #5b0888;
 }
 
+#work{
+  display: flex;
+}
+
 /* services  */
 .services-container {
   gap: 1.5rem;
