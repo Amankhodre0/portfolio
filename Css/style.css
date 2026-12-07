@@ -529,6 +529,11 @@ img {
   color: #5b0888;
 }
 
+@media screen and (min-width: 768px) {
+  .qualification-data {
+    column-gap: 3rem;
+  }
+}
 
 
 /* services  */
